@@ -55,6 +55,17 @@ No downloaded models, textures, music, or other external game assets are used.
 - `src/ui.js`, `src/style.css` — HUD, menus, maps, dialogue, and responsive presentation.
 - `src/audio.js`, `src/effects.js` — synthesized sound and particle feedback.
 
+## Deploy to Vercel
+
+The included `vercel.json` configures Vercel to install with `npm ci`, build with Vite, and publish `dist`.
+
+```bash
+npx vercel login
+npx vercel --prod
+```
+
+Run those commands from the project root in a network-enabled environment. The first command authenticates your Vercel account; the second creates or updates the production project. Alternatively, import the repository into Vercel and keep the detected Vite settings.
+
 ## Open-source research
 
 The implementation was informed by these widely used or highly rated projects. Wilderfall uses original code and assets; no game assets were copied.
